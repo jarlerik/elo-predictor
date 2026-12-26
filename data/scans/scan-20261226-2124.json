@@ -1,0 +1,1333 @@
+{
+ "generatedAt": "2026-12-26T19:24:11.166Z",
+ "alpha": 0.05,
+ "books": [
+  "veikkaus_fi",
+  "unibet_fi",
+  "leovegas_fi"
+ ],
+ "hours": 36,
+ "leagues": [
+  {
+   "league": "nhl",
+   "fetchedAt": "2026-12-26T19:24:09.444Z",
+   "cached": false,
+   "creditsLeft": 408,
+   "alpha": 0.05,
+   "books": [
+    "veikkaus_fi",
+    "unibet_fi",
+    "leovegas_fi"
+   ],
+   "games": [
+    {
+     "league": "nhl",
+     "eventId": "a8e5bf71e712f21d9f3973c9c69023aa",
+     "commence": "2026-12-26T23:00:00Z",
+     "home": "FLA",
+     "away": "TBL",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.41710114702815426,
+      "draw": 0.2424732269145282,
+      "away": 0.40622884224779965
+     },
+     "pTwo": {
+      "home": 0.5225653206650831,
+      "away": 0.5186232909005186
+     },
+     "pinnacle": {
+      "home": 1.95,
+      "away": 1.95
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.9,
+        "away": 1.9
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 2.4,
+        "draw": 4.35,
+        "away": 2.55
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 2.43,
+        "draw": 4.35,
+        "away": 2.6
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "93c0f4b947b1a354841affcf8e99b8ae",
+     "commence": "2026-12-27T00:00:00Z",
+     "home": "BOS",
+     "away": "NYI",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.4574914220358368,
+      "draw": 0.24052916416115455,
+      "away": 0.36843721215842795
+     },
+     "pTwo": {
+      "home": 0.5649717514124294,
+      "away": 0.47516198704103674
+     },
+     "pinnacle": {
+      "home": 1.81,
+      "away": 2.13
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.78,
+        "away": 2.04
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 2.18,
+        "draw": 4.4,
+        "away": 2.85
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 2.2,
+        "draw": 4.4,
+        "away": 2.85
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "70b95f3850ff4ba8618fb4864097e523",
+     "commence": "2026-12-27T00:00:00Z",
+     "home": "BUF",
+     "away": "NJD",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.34522439585730724,
+      "draw": 0.23645320197044334,
+      "away": 0.4836759371221281
+     },
+     "pTwo": {
+      "home": 0.44715447154471544,
+      "away": 0.5920344456404737
+     },
+     "pinnacle": {
+      "home": 2.31,
+      "away": 1.69
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 2.2,
+        "away": 1.67
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 3,
+        "draw": 4.3,
+        "away": 2.14
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 3,
+        "draw": 4.35,
+        "away": 2.14
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "f691318dc906e602eb3d1a9e565f7923",
+     "commence": "2026-12-27T00:00:00Z",
+     "home": "CAR",
+     "away": "PIT",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.6841505131128849,
+      "draw": 0.19831432821021316,
+      "away": 0.1858736059479554
+     },
+     "pTwo": {
+      "home": 0.7834757834757835,
+      "away": 0.2571896188917465
+     },
+     "pinnacle": {
+      "home": 1.28,
+      "away": 4.06
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.28,
+        "away": 3.7
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 1.49,
+        "draw": 5.4,
+        "away": 5.6
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 1.5,
+        "draw": 5.4,
+        "away": 5.6
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "62a4b244f1e462dd282a30f5a2bf255d",
+     "commence": "2026-12-27T00:00:00Z",
+     "home": "NSH",
+     "away": "DET",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.46367851622874806,
+      "draw": 0.24203307785397338,
+      "away": 0.35949670461354105
+     },
+     "pTwo": {
+      "home": 0.5741127348643006,
+      "away": 0.4662992793556593
+     },
+     "pinnacle": {
+      "home": 1.78,
+      "away": 2.17
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.74,
+        "away": 2.1
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 2.18,
+        "draw": 4.2,
+        "away": 2.95
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 2.2,
+        "draw": 4.25,
+        "away": 2.95
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "7188f7b47ab2edcafc4395f30da31e56",
+     "commence": "2026-12-27T00:00:00Z",
+     "home": "MIN",
+     "away": "WPG",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.5597014925373134,
+      "draw": 0.23037051257439048,
+      "away": 0.27656141968195436
+     },
+     "pTwo": {
+      "home": 0.6773399014778325,
+      "away": 0.3629165291982843
+     },
+     "pinnacle": {
+      "home": 1.48,
+      "away": 2.84
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.44,
+        "away": 2.78
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 1.82,
+        "draw": 4.5,
+        "away": 3.8
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 1.83,
+        "draw": 4.5,
+        "away": 3.8
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "9128196a21d38371bc9caae9e2b5c446",
+     "commence": "2026-12-27T00:00:00Z",
+     "home": "MTL",
+     "away": "TOR",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.49525381758151055,
+      "draw": 0.23842638585336776,
+      "away": 0.3316749585406301
+     },
+     "pTwo": {
+      "home": 0.6043956043956044,
+      "away": 0.4339250493096647
+     },
+     "pinnacle": {
+      "home": 1.68,
+      "away": 2.32
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.62,
+        "away": 2.28
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 2.05,
+        "draw": 4.25,
+        "away": 3.2
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 2.06,
+        "draw": 4.25,
+        "away": 3.2
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "4c52cf54dd18d7bfcf78e8a1dcab9f3f",
+     "commence": "2026-12-27T01:00:00Z",
+     "home": "WSH",
+     "away": "CBJ",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.5442176870748299,
+      "draw": 0.23300970873786406,
+      "away": 0.28839221341023796
+     },
+     "pTwo": {
+      "home": 0.6582884500299223,
+      "away": 0.379965457685665
+     },
+     "pinnacle": {
+      "home": 1.52,
+      "away": 2.71
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.55,
+        "away": 2.44
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 1.89,
+        "draw": 4.4,
+        "away": 3.55
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 1.89,
+        "draw": 4.5,
+        "away": 3.6
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "20565efdaf22f0c9642cd9ff2475a188",
+     "commence": "2026-12-27T03:00:00Z",
+     "home": "CGY",
+     "away": "VAN",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.5263157894736842,
+      "draw": 0.2321532211259431,
+      "away": 0.3063569057952515
+     },
+     "pTwo": {
+      "home": 0.6336405529953917,
+      "away": 0.40575433419402435
+     },
+     "pinnacle": {
+      "home": 1.6,
+      "away": 2.51
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.6,
+        "away": 2.34
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 1.89,
+        "draw": 4.5,
+        "away": 3.55
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 1.89,
+        "draw": 4.5,
+        "away": 3.55
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "cc30631327306a79d55eefb6e8533254",
+     "commence": "2026-12-27T03:00:00Z",
+     "home": "LAK",
+     "away": "UTA",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.37641154328732745,
+      "draw": 0.2410606669345118,
+      "away": 0.4494382022471911
+     },
+     "pTwo": {
+      "home": 0.48203330411919376,
+      "away": 0.5592272496187086
+     },
+     "pinnacle": {
+      "home": 2.15,
+      "away": 1.79
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.95,
+        "away": 1.85
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 2.7,
+        "draw": 4.35,
+        "away": 2.28
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 2.7,
+        "draw": 4.4,
+        "away": 2.3
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "5f1cdbe314b89155d9de7d41a4d30e41",
+     "commence": "2026-12-27T03:00:00Z",
+     "home": "SJS",
+     "away": "VGK",
+     "mapped": true,
+     "threeWayBooks": 14,
+     "twoWayBooks": 12,
+     "pThree": {
+      "home": 0.319318786588611,
+      "draw": 0.23814248858900575,
+      "away": 0.5080440304826419
+     },
+     "pTwo": {
+      "home": 0.4212945231711987,
+      "away": 0.6183249016301293
+     },
+     "pinnacle": {
+      "home": 2.44,
+      "away": 1.62
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 2.34,
+        "away": 1.6
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 3.35,
+        "draw": 4.2,
+        "away": 2
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 3.35,
+        "draw": 4.25,
+        "away": 2.02
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "1e8d56ec5f70293f01479836b0851ced",
+     "commence": "2026-12-27T20:10:00Z",
+     "home": "CHI",
+     "away": "PHI",
+     "mapped": true,
+     "threeWayBooks": 13,
+     "twoWayBooks": 8,
+     "pThree": {
+      "home": 0.3477711033828644,
+      "draw": 0.24287922278648708,
+      "away": 0.48161120840630456
+     },
+     "pTwo": {
+      "home": 0.45016077170418006,
+      "away": 0.5962521294718911
+     },
+     "pinnacle": null,
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 2.3,
+        "away": 1.62
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 3,
+        "draw": 4.4,
+        "away": 2.08
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 3.05,
+        "draw": 4.5,
+        "away": 2.1
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "355849e1e3a022cc75735a884a18499e",
+     "commence": "2026-12-27T22:10:00Z",
+     "home": "STL",
+     "away": "NYR",
+     "mapped": true,
+     "threeWayBooks": 13,
+     "twoWayBooks": 8,
+     "pThree": {
+      "home": 0.43341213553979513,
+      "draw": 0.24641577060931902,
+      "away": 0.3893805309734513
+     },
+     "pTwo": {
+      "home": 0.5591054313099042,
+      "away": 0.48916841369671565
+     },
+     "pinnacle": null,
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.74,
+        "away": 2.1
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 2.43,
+        "draw": 4.25,
+        "away": 2.55
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 2.45,
+        "draw": 4.3,
+        "away": 2.6
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "33001d208175dc426f1199592aa64173",
+     "commence": "2026-12-27T23:10:00Z",
+     "home": "CBJ",
+     "away": "EDM",
+     "mapped": true,
+     "threeWayBooks": 13,
+     "twoWayBooks": 7,
+     "pThree": {
+      "home": 0.33363663936912347,
+      "draw": 0.23970363913706694,
+      "away": 0.5009107468123861
+     },
+     "pTwo": {
+      "home": 0.430239704978488,
+      "away": 0.6178287731685789
+     },
+     "pinnacle": null,
+     "books": {
+      "unibet_fi": {
+       "regulation": {
+        "home": 3.15,
+        "draw": 4.5,
+        "away": 2
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 3.15,
+        "draw": 4.5,
+        "away": 2.02
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "183d00f3b95fd677662f3e82848834a2",
+     "commence": "2026-12-28T00:10:00Z",
+     "home": "NJD",
+     "away": "BOS",
+     "mapped": true,
+     "threeWayBooks": 13,
+     "twoWayBooks": 7,
+     "pThree": {
+      "home": 0.551654964894684,
+      "draw": 0.22802653399668324,
+      "away": 0.29100529100529093
+     },
+     "pTwo": {
+      "home": 0.6591337099811675,
+      "away": 0.38716814159292035
+     },
+     "pinnacle": null,
+     "books": {
+      "unibet_fi": {
+       "regulation": {
+        "home": 1.8,
+        "draw": 4.75,
+        "away": 3.75
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 1.81,
+        "draw": 4.75,
+        "away": 3.75
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "bb2c0783274699f4f7bed41279165089",
+     "commence": "2026-12-28T00:10:00Z",
+     "home": "MTL",
+     "away": "DAL",
+     "mapped": true,
+     "threeWayBooks": 13,
+     "twoWayBooks": 7,
+     "pThree": {
+      "home": 0.40831477357089835,
+      "draw": 0.25096965548710926,
+      "away": 0.41353383458646614
+     },
+     "pTwo": {
+      "home": 0.5219985085756899,
+      "away": 0.5251312828207052
+     },
+     "pinnacle": null,
+     "books": {
+      "unibet_fi": {
+       "regulation": {
+        "home": 2.5,
+        "draw": 4.2,
+        "away": 2.5
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 2.5,
+        "draw": 4.2,
+        "away": 2.55
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "fd30e84081191d7299710432b3f7ca7b",
+     "commence": "2026-12-28T00:10:00Z",
+     "home": "NYI",
+     "away": "OTT",
+     "mapped": true,
+     "threeWayBooks": 13,
+     "twoWayBooks": 6,
+     "pThree": {
+      "home": 0.30253025302530256,
+      "draw": 0.236254295532646,
+      "away": 0.5355404089581305
+     },
+     "pTwo": {
+      "home": 0.4029550033579584,
+      "away": 0.6437768240343347
+     },
+     "pinnacle": null,
+     "books": {
+      "unibet_fi": {
+       "regulation": {
+        "home": 3.6,
+        "draw": 4.6,
+        "away": 1.83
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 3.6,
+        "draw": 4.6,
+        "away": 1.83
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nhl",
+     "eventId": "903eac20c92f817eacf35a864df3740e",
+     "commence": "2026-12-28T01:10:00Z",
+     "home": "ANA",
+     "away": "COL",
+     "mapped": true,
+     "threeWayBooks": 13,
+     "twoWayBooks": 7,
+     "pThree": {
+      "home": 0.3149155453764672,
+      "draw": 0.2304147465437788,
+      "away": 0.5291005291005292
+     },
+     "pTwo": {
+      "home": 0.4129387474191328,
+      "away": 0.6329113924050632
+     },
+     "pinnacle": null,
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 2.34,
+        "away": 1.6
+       }
+      },
+      "unibet_fi": {
+       "regulation": {
+        "home": 3.45,
+        "draw": 4.6,
+        "away": 1.88
+       }
+      },
+      "leovegas_fi": {
+       "regulation": {
+        "home": 3.45,
+        "draw": 4.6,
+        "away": 1.88
+       }
+      }
+     },
+     "best": null
+    }
+   ],
+   "candidates": [],
+   "unmatched": []
+  },
+  {
+   "league": "liiga",
+   "fetchedAt": "2026-12-26T19:24:09.702Z",
+   "cached": false,
+   "creditsLeft": 406,
+   "alpha": 0.05,
+   "books": [
+    "veikkaus_fi",
+    "unibet_fi",
+    "leovegas_fi"
+   ],
+   "games": [],
+   "candidates": [],
+   "unmatched": []
+  },
+  {
+   "league": "epl",
+   "fetchedAt": "2026-12-26T19:24:10.200Z",
+   "cached": false,
+   "creditsLeft": 404,
+   "alpha": 0.05,
+   "books": [
+    "veikkaus_fi",
+    "unibet_fi",
+    "leovegas_fi"
+   ],
+   "games": [
+    {
+     "league": "epl",
+     "eventId": "ea74062cacb8d0c5b9267b578f2c63db",
+     "commence": "2026-12-26T20:00:00Z",
+     "home": "NEW",
+     "away": "MCI",
+     "mapped": true,
+     "threeWayBooks": 28,
+     "twoWayBooks": 0,
+     "pThree": {
+      "home": 0.26904864399483425,
+      "draw": 0.26499894000424,
+      "away": 0.5149330587023687
+     },
+     "pTwo": null,
+     "pinnacle": {
+      "home": 3.8,
+      "draw": 3.83,
+      "away": 1.99
+     },
+     "books": {
+      "veikkaus_fi": {
+       "fullTime": {
+        "home": 3.7,
+        "draw": 3.75,
+        "away": 1.94
+       }
+      },
+      "unibet_fi": {
+       "fullTime": {
+        "home": 3.9,
+        "draw": 3.9,
+        "away": 1.95
+       }
+      },
+      "leovegas_fi": {
+       "fullTime": {
+        "home": 3.75,
+        "draw": 3.9,
+        "away": 1.88
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "epl",
+     "eventId": "35e5fdddd98872b3c4efe4a58ce46563",
+     "commence": "2026-12-27T14:00:00Z",
+     "home": "COV",
+     "away": "CHE",
+     "mapped": true,
+     "threeWayBooks": 28,
+     "twoWayBooks": 0,
+     "pThree": {
+      "home": 0.21155961750021152,
+      "draw": 0.2329264884002608,
+      "away": 0.606207565470417
+     },
+     "pTwo": null,
+     "pinnacle": {
+      "home": 4.76,
+      "draw": 4.36,
+      "away": 1.68
+     },
+     "books": {
+      "veikkaus_fi": {
+       "fullTime": {
+        "home": 4.6,
+        "draw": 4.15,
+        "away": 1.68
+       }
+      },
+      "unibet_fi": {
+       "fullTime": {
+        "home": 5.2,
+        "draw": 4.6,
+        "away": 1.63
+       }
+      },
+      "leovegas_fi": {
+       "fullTime": {
+        "home": 4.9,
+        "draw": 4.4,
+        "away": 1.6
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "epl",
+     "eventId": "5b74cd66d034e40568553b0e702b69f1",
+     "commence": "2026-12-27T16:30:00Z",
+     "home": "MUN",
+     "away": "NFO",
+     "mapped": true,
+     "threeWayBooks": 28,
+     "twoWayBooks": 0,
+     "pThree": {
+      "home": 0.48619214313496695,
+      "draw": 0.26887502688750264,
+      "away": 0.29804482594182174
+     },
+     "pTwo": null,
+     "pinnacle": {
+      "home": 2.13,
+      "draw": 3.75,
+      "away": 3.39
+     },
+     "books": {
+      "veikkaus_fi": {
+       "fullTime": {
+        "home": 2.05,
+        "draw": 3.7,
+        "away": 3.35
+       }
+      },
+      "unibet_fi": {
+       "fullTime": {
+        "home": 2.05,
+        "draw": 3.8,
+        "away": 3.5
+       }
+      },
+      "leovegas_fi": {
+       "fullTime": {
+        "home": 2.02,
+        "draw": 3.7,
+        "away": 3.4
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "epl",
+     "eventId": "66cb0f1b125af7ca4659af3183762b24",
+     "commence": "2026-12-27T19:00:00Z",
+     "home": "CRY",
+     "away": "ARS",
+     "mapped": true,
+     "threeWayBooks": 28,
+     "twoWayBooks": 0,
+     "pThree": {
+      "home": 0.13063015989131568,
+      "draw": 0.20123963615873783,
+      "away": 0.7171543316121631
+     },
+     "pTwo": null,
+     "pinnacle": {
+      "home": 7.94,
+      "draw": 5.04,
+      "away": 1.41
+     },
+     "books": {
+      "veikkaus_fi": {
+       "fullTime": {
+        "home": 7,
+        "draw": 4.75,
+        "away": 1.42
+       }
+      },
+      "unibet_fi": {
+       "fullTime": {
+        "home": 9,
+        "draw": 5.2,
+        "away": 1.37
+       }
+      },
+      "leovegas_fi": {
+       "fullTime": {
+        "home": 8.5,
+        "draw": 5,
+        "away": 1.35
+       }
+      }
+     },
+     "best": null
+    }
+   ],
+   "candidates": [],
+   "unmatched": []
+  },
+  {
+   "league": "nba",
+   "fetchedAt": "2026-12-26T19:24:10.711Z",
+   "cached": false,
+   "creditsLeft": 402,
+   "alpha": 0.05,
+   "books": [
+    "veikkaus_fi",
+    "unibet_fi",
+    "leovegas_fi"
+   ],
+   "games": [
+    {
+     "league": "nba",
+     "eventId": "9309de3312832381732f0c61d63dbf50",
+     "commence": "2026-12-26T20:40:00Z",
+     "home": "ATL",
+     "away": "CHA",
+     "mapped": true,
+     "threeWayBooks": 0,
+     "twoWayBooks": 28,
+     "pThree": null,
+     "pTwo": {
+      "home": 0.6815703380588877,
+      "away": 0.3633192849876471
+     },
+     "pinnacle": {
+      "home": 1.48,
+      "away": 2.85
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.48,
+        "away": 2.62
+       }
+      },
+      "unibet_fi": {
+       "moneyline": {
+        "home": 1.46,
+        "away": 2.75
+       }
+      },
+      "leovegas_fi": {
+       "moneyline": {
+        "home": 1.45,
+        "away": 2.75
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nba",
+     "eventId": "6d44f442ccd625d5aa74066003030039",
+     "commence": "2026-12-26T22:10:00Z",
+     "home": "UTA",
+     "away": "IND",
+     "mapped": true,
+     "threeWayBooks": 0,
+     "twoWayBooks": 28,
+     "pThree": null,
+     "pTwo": {
+      "home": 0.446907400786557,
+      "away": 0.5995203836930455
+     },
+     "pinnacle": {
+      "home": 2.27,
+      "away": 1.69
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 2.2,
+        "away": 1.67
+       }
+      },
+      "unibet_fi": {
+       "moneyline": {
+        "home": 2.28,
+        "away": 1.65
+       }
+      },
+      "leovegas_fi": {
+       "moneyline": {
+        "home": 2.25,
+        "away": 1.64
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nba",
+     "eventId": "d9c0710852c86a326f1fc450fb4c25cd",
+     "commence": "2026-12-26T23:10:00Z",
+     "home": "BKN",
+     "away": "NOP",
+     "mapped": true,
+     "threeWayBooks": 0,
+     "twoWayBooks": 28,
+     "pThree": null,
+     "pTwo": {
+      "home": 0.5690871841566127,
+      "away": 0.47810288774144205
+     },
+     "pinnacle": {
+      "home": 1.79,
+      "away": 2.14
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.75,
+        "away": 2.07
+       }
+      },
+      "unibet_fi": {
+       "moneyline": {
+        "home": 1.77,
+        "away": 2.07
+       }
+      },
+      "leovegas_fi": {
+       "moneyline": {
+        "home": 1.77,
+        "away": 2.06
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nba",
+     "eventId": "a6fc2e76df6f3a0287aa5dd686ed7adf",
+     "commence": "2026-12-27T00:10:00Z",
+     "home": "ORL",
+     "away": "TOR",
+     "mapped": true,
+     "threeWayBooks": 0,
+     "twoWayBooks": 28,
+     "pThree": null,
+     "pTwo": {
+      "home": 0.6234413965087281,
+      "away": 0.4217985490129914
+     },
+     "pinnacle": {
+      "home": 1.62,
+      "away": 2.45
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.6,
+        "away": 2.34
+       }
+      },
+      "unibet_fi": {
+       "moneyline": {
+        "home": 1.62,
+        "away": 2.33
+       }
+      },
+      "leovegas_fi": {
+       "moneyline": {
+        "home": 1.61,
+        "away": 2.32
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nba",
+     "eventId": "3301eda55963f5f3b07831c63daf38c8",
+     "commence": "2026-12-27T01:10:00Z",
+     "home": "CHI",
+     "away": "DET",
+     "mapped": true,
+     "threeWayBooks": 0,
+     "twoWayBooks": 28,
+     "pThree": null,
+     "pTwo": {
+      "home": 0.4003843689942345,
+      "away": 0.6461617989144482
+     },
+     "pinnacle": {
+      "home": 2.59,
+      "away": 1.56
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 2.47,
+        "away": 1.54
+       }
+      },
+      "unibet_fi": {
+       "moneyline": {
+        "home": 2.48,
+        "away": 1.55
+       }
+      },
+      "leovegas_fi": {
+       "moneyline": {
+        "home": 2.45,
+        "away": 1.55
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nba",
+     "eventId": "c93e7c4124dedbbbdae8c014f49b46ce",
+     "commence": "2026-12-27T01:10:00Z",
+     "home": "DAL",
+     "away": "PHX",
+     "mapped": true,
+     "threeWayBooks": 0,
+     "twoWayBooks": 28,
+     "pThree": null,
+     "pTwo": {
+      "home": 0.5868544600938969,
+      "away": 0.45930553003858177
+     },
+     "pinnacle": {
+      "home": 1.73,
+      "away": 2.24
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 1.7,
+        "away": 2.15
+       }
+      },
+      "unibet_fi": {
+       "moneyline": {
+        "home": 1.7,
+        "away": 2.18
+       }
+      },
+      "leovegas_fi": {
+       "moneyline": {
+        "home": 1.68,
+        "away": 2.17
+       }
+      }
+     },
+     "best": null
+    },
+    {
+     "league": "nba",
+     "eventId": "ab2c8ee57af001c27ae4db05e15e3b00",
+     "commence": "2026-12-27T03:40:00Z",
+     "home": "LAC",
+     "away": "MEM",
+     "mapped": true,
+     "threeWayBooks": 0,
+     "twoWayBooks": 28,
+     "pThree": null,
+     "pTwo": {
+      "home": 0.25799793601651183,
+      "away": 0.7903888713246918
+     },
+     "pinnacle": {
+      "home": 3.95,
+      "away": 1.29
+     },
+     "books": {
+      "veikkaus_fi": {
+       "moneyline": {
+        "home": 3.8,
+        "away": 1.27
+       }
+      },
+      "unibet_fi": {
+       "moneyline": {
+        "home": 3.9,
+        "away": 1.27
+       }
+      },
+      "leovegas_fi": {
+       "moneyline": {
+        "home": 3.85,
+        "away": 1.26
+       }
+      }
+     },
+     "best": null
+    }
+   ],
+   "candidates": [],
+   "unmatched": []
+  },
+  {
+   "league": "ucl",
+   "fetchedAt": "2026-12-26T19:24:11.164Z",
+   "cached": false,
+   "creditsLeft": 400,
+   "alpha": 0.05,
+   "books": [
+    "veikkaus_fi",
+    "unibet_fi",
+    "leovegas_fi"
+   ],
+   "games": [],
+   "candidates": [],
+   "unmatched": []
+  }
+ ]
+}
